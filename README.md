@@ -5,7 +5,7 @@ The goal is to demonstrate the basic setup of a web application and ensure that 
 
 The software displays a "Hello World" message on page load and allows the user to click a button to update the message dynamically using JavaScript. This helps me strengthen my foundation in web development and prepare for building larger, interactive applications in the future.
 
-[Software Demo Video](http://youtube)
+[Software Demo Video](https://youtu.be/FEz5hZOEitg)
 
 # Development Environment
 
